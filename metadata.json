@@ -1,0 +1,6 @@
+{
+  "name": "Atlys - Visas on Time",
+  "description": "Android visa application & processing app exact to Atlys with instant visa checker, passport scanner, photo studio, guaranteed on-time tracking, and AI visa assistant.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
